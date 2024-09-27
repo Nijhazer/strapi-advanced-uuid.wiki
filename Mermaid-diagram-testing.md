@@ -24,3 +24,23 @@ erDiagram
         uuid parentId FK
     }
 ```
+
+```mermaid
+---
+title: Collections Entities - Product Model
+---
+erDiagram
+    CURRICULUM ||--|{ COURSE : "has"
+    COURSE ||--|{ MODULE : "has"
+    COURSE ||--o{ RESOURCE: "has"
+    MODULE ||--|{ TOPIC : "has"
+    MODULE ||--o{ RESOURCE: "has"
+    TOPIC ||--|{ LESSON : "has"
+    TOPIC ||--o{ RESOURCE: "has"
+    LESSON ||--o{ RESOURCE: "has"
+    LICENSE-POLICY o|--|| CURRICULUM: "applies to"
+    LICENSE-POLICY o|--|| COURSE: "applies to"
+    LICENSE-POLICY o|--|| MODULE: "applies to"
+    LICENSE-POLICY o|--|| TOPIC: "applies to"
+    LICENSE-POLICY o|--|| LESSON: "applies to"
+```
