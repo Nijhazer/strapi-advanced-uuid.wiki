@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Standards Entities
+title: Standards Entities - Product Model
 ---
 erDiagram
     STANDARD-SET ||--|{ STANDARD : "is a grouping of"
